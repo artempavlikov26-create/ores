@@ -1,0 +1,9 @@
+name: OrePrivates
+version: '1.0'
+main: ru.potatoworld.oreprivates.OrePrivates
+api-version: '26.3'
+commands:
+  private:
+    aliases: [pv]
+    description: Управление приватом
+    usage: "/private info | add <ник> | remove <ник> | tnt"
